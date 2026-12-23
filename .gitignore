@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+/config.py
+*secret*
+*token*
+*.pem
+*.key
+
+# Large data / experiment artifacts
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.parquet
+*.feather
+*.h5
+*.csv
+*.json
+!configs/*.json
+
+# Local HTML reports / IDE files
+*.html
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
+.DS_Store

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liquidity-engine-improved"
+version = "4.0.0"
+description = "Standalone causal V4 Liquidity & Manipulation-Leg Swing Engine with ATR-adaptive tolerances and time-gap utilities."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24,<3.0",
+    "pandas>=2.0,<3.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["liquidity_engine*"]
